@@ -1,0 +1,16 @@
+# Virtual environment
+venv/
+__pycache__/
+
+# Index and embeddings
+index/
+*.faiss
+*.json
+
+# Environment files
+.env
+.env.*
+
+# Cache and system files
+*.cache
+.DS_Store

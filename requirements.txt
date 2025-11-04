@@ -1,0 +1,7 @@
+faiss-cpu
+sentence-transformers
+numpy
+tqdm
+python-dotenv
+requests
+tf-keraspython 
